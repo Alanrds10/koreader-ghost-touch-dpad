@@ -4,7 +4,7 @@ My Kindle Basic (11th Gen, 2022) developed severe ghost touches that made both t
 
 To make the device usable again, I built a KOReader **User Patch** (`2-dpad-l-gestures.lua`) that acts as a global touch firewall and turns the screen into a swipe-only virtual D-Pad.
 
-**GitHub Repo:** https://github.com/YOUR_USERNAME/koreader-ghost-touch-dpad
+**GitHub Repo:** https://github.com/Alanrds10/koreader-ghost-touch-dpad
 
 ### What it does
 * **Global Touch Firewall:** Intercepts raw touch events before they reach the UI, blocking 100% of single taps, double taps, long-presses, and sudden coordinate "teleports" caused by failing digitizers.
