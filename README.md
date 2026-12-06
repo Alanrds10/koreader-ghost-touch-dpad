@@ -24,6 +24,20 @@ To make the device usable again, I built a KOReader **User Patch** (`2-dpad-l-ge
 | **Inverted L (`↓ ←`)** | Back | Back / Close menu or dialog (`Back`) |
 | **Taps / Holds / Jumps** | Blocked | Blocked |
 
+### Calibrating Dead Zones (`DEAD_ZONES`)
+
+If your ghost touches consistently originate from a specific damaged spot or screen edge, you can exclude that area using `DEAD_ZONES`. Any touch trace that **starts** inside a dead zone is immediately discarded.
+
+`DEAD_ZONES` uses **normalized coordinates (`0.0` to `1.0`)**, so the configuration stays resolution-independent:
+* `(0.0, 0.0)` = top-left corner
+* `(1.0, 1.0)` = bottom-right corner
+
+#### 1. Capture ghost-touch coordinates
+1. Open `koreader/patches/2-dpad-l-gestures.lua` and temporarily enable raw sample logging in the `CFG` block:
+   ```lua
+   DEBUG_LOG = true,
+   RAW_SAMPLE_LOGS = 80,
+
 ### Installation
 *(Requires KOReader — on Kindle, a jailbreak is required first.)*
 
