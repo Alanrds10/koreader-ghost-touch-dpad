@@ -39,7 +39,7 @@ If your ghost touches consistently originate from a specific damaged spot or scr
    RAW_SAMPLE_LOGS = 80,
 
 ### Installation
-*(Requires KOReader — on Kindle, a jailbreak is required first.)*
+*(Requires KOReader - on Kindle, a jailbreak is required first.)*
 
 1. Download `2-dpad-l-gestures.lua` from the GitHub repo.
 2. Copy it into your `koreader/patches/` folder (create the `patches` folder if it doesn't exist).
@@ -52,4 +52,4 @@ If your ghost touches consistently originate from a specific damaged spot or scr
 * **Tested on:** Kindle Basic 11th Gen (2022), Firmware 5.19.2.0.1, KOReader `v2026.07.1`. It should theoretically work on other touchscreen devices running KOReader (Kobo, PocketBook, other Kindles), though I haven't tested them yet.
 * **Tip for `v2026.07.1` users:** If you want all your books in a single flat list without navigating author folders, you can set `["home_dir"]` to your books folder and `["show_flat_view"] = true` in `settings.reader.lua`.
 
-Feedback, bug reports, and PRs are very welcome—especially if you test it on other e-readers or KOReader versions!
+Feedback, bug reports, and PRs are very welcome, especially if you test it on other e-readers or KOReader versions!
