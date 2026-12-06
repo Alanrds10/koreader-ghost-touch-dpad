@@ -38,7 +38,7 @@ Built to rescue a Kindle Basic (11th Gen, 2022) suffering from severe phantom to
 
 *(Requires KOReader. On Kindle devices, a jailbreak is required first.)*
 
-1. Download [`2-dpad-l-gestures.lua`](https://raw.githubusercontent.com/Alanrds10/koreader-ghost-touch-dpad/main/2-dpad-l-gestures.lua) (Right-click → **Save Link As...**).
+1. Download [`2-dpad-l-gestures.lua`](https://github.com/Alanrds10/koreader-ghost-touch-dpad/blob/main/2-dpad-l-gestures.lua) (Right-click → **Save Link As...**).
 2. Connect your e-reader via USB or SSH and copy `2-dpad-l-gestures.lua` into your `koreader/patches/` directory (create the `patches` folder if it does not exist).
 3. Restart KOReader.
 
